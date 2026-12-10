@@ -10,15 +10,15 @@ class Solution(object):
         return digits
 
     def isHappy(self, n):
-        hash_table = {}
+        visit = set()
         num = 0
         while num != 1:
             digits = self.extract_digit(n)
             num = sum(i**2 for i in digits)
-            if num in hash_table:
+            if num in visit:
                 return False
             else:
-                hash_table[num] = 0
+                visit.add(num)
             n = num
         return True
 
