@@ -1,5 +1,7 @@
 # https://leetcode.com/problems/count-of-substrings-containing-every-vowel-and-k-consonants-ii/
 
+from collections import defaultdict
+
 class Solution:
     def countOfSubstrings(self, word: str, k: int) -> int:
         
