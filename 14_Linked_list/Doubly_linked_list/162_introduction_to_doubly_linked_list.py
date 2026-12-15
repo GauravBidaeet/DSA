@@ -1,0 +1,1 @@
+# This is just a small introduction to doubly linked list. In this we will learn about the basic structure of doubly linked list and how it works.
